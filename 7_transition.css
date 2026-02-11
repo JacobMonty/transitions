@@ -1,0 +1,192 @@
+
+
+:root {
+
+
+    /*font sizes*/
+    --font-size-s: 0.9rem;
+    --font-size-n: 1rem;
+    --font-size-m: 1.12rem;
+    --font-size-l: 1.5rem;
+    --font-size-xl: 2rem;
+    --font-size-xxl: 2.3rem;
+    --font-size-xxxl: 3rem;
+    
+
+    /*Font weight*/
+    --font-weight-normal: 400;
+    --font-weight-medium: 500;
+    --font-weight-semibold: 600;
+    --font-weight-bold: 700;
+
+}
+
+main {
+
+    margin-left: 150px;
+
+}
+
+header {
+
+    position: sticky;
+    top: 0;
+    
+    padding: 10px 10px;
+    background: #ff0000;
+    text-align: center; 
+    font-size: var(--font-size-xxl);
+
+    align-self: flex-start;
+    align-items: start;
+
+}
+
+#menuItems {
+
+  height: 100%;
+  width: 150px;
+  position: fixed;
+  z-index: 1;
+  top: 0;
+  left: 0;
+  background-color: #000000;
+  overflow-x: hidden;
+  padding-top: 20px;
+  text-align: center;
+  color:black;
+  font-size: var(--font-size-s);
+  line-height: 200%;
+
+
+  
+
+}
+
+h1 {
+    text-align: center;
+}
+
+#container {
+
+    display: flex; 
+    justify-content: space-around; 
+    padding: 1%;
+    gap: 1rem;
+    flex-wrap: wrap;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    word-break: break-all;
+    color: gray;
+
+}
+
+
+div article {
+
+    width: 240px;
+    padding: 20px;
+    margin: 10px;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    word-break: break-all;
+    transition: width 2s, color 2s, height 2s, font-size 2s;
+    
+
+}
+
+div article:hover {
+
+    width: 20%;
+    color: black;
+    height: 30%;
+    font-size: 120%;
+}
+
+
+#container p:first-of-type::first-letter{
+
+    font-size: 200%;
+   
+
+
+}
+
+#container p a::after {
+
+    content: url(arrow.png);
+}
+
+
+#menuItems button {
+    background-color: rgb(0, 13, 255);
+    border: none;
+    color: white;
+    padding: 16px 48px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    cursor: pointer;
+
+}
+
+ul li {
+    border: none;
+    background-color: yellow;
+    color: blue;
+    list-style-type: none;
+    list-style: none;
+    display: auto;
+
+    text-align: center;
+    text-decoration: none;
+
+}
+
+ul li:hover {
+    background: blue;
+    color: rgb(0, 0, 0);
+    text-decoration-color: #000000;
+    color: black;
+}
+
+ul li a:hover {
+    color: black;
+}
+
+
+
+#menuItems button:hover {
+    background-color: rgb(186, 186, 18);
+    color: black;
+    
+}
+
+#container article a:hover {
+    color: black;
+}
+
+#jumpMenu {
+    display: none;
+    padding: 0;
+    margin: 0;
+}
+
+#jumpMenu li:hover a {
+    color: black;
+}
+
+#recentArticles:hover + #jumpMenu {
+    display: block;
+}
+
+#jumpMenu:hover {
+    display: block;
+}
+
+
+
+
+
+
